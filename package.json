@@ -1,0 +1,12 @@
+{
+  "name": "gpwp-141-heroku-hola-mundo",
+  "version": "1.0.0",
+  "description": "Hola Mundo PaaS Demo for GPWP-141 (Heroku)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
